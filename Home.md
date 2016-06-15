@@ -1,3 +1,4 @@
 Welcome to the SoftwareLockMass wiki!
 
-The program 
+SoftwareLockMass is a tool for calibrating mass spectra files based on identified peptides. 
+
