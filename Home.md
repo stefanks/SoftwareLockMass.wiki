@@ -1,3 +1,7 @@
 Welcome to the SoftwareLockMass wiki!
 
-SoftwareLockMass is a tool for calibrating mass spectra files based on identified peptides. The spectra files can be in an mzML format, or in the proprietary Thermo .raw. 
+SoftwareLockMass is a tool for calibrating mass spectra files based on identified peptides. The spectra files can be in the [mzML](http://www.psidev.info/mzml_1_0_0%20) format, or in the proprietary Thermo raw format. 
+
+### Requirements
+
+In order to use Thermo raw files as inputs, please download and install the MSFileReader by creating an account at [https://thermo.flexnetoperations.com/control/thmo/login](https://thermo.flexnetoperations.com/control/thmo/login).
