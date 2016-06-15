@@ -4,7 +4,7 @@ SoftwareLockMass is a tool for calibrating mass spectra files based on identifie
 
 ### Command Line Version Usage
 
-### Command Line Version Usage
+### GUI Version Usage
 
 ### Requirements
 
